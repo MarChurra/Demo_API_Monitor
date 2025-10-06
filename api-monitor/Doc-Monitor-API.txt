@@ -1,0 +1,12 @@
+Versão Desktop - 
+Acessível através da barra de navegação lateral (VMSLayout)
+
+Versão Mobile - 
+Acessível através do Menu > Monitor API (MobileNavigation)
+
+Legendas -
+São custom, geridas pelo componente ChartLabel.
+A informação é declarada dentro de cada gráfico, para depois ser importada para o ApiMonitor, para depois ser digerida pelo componente do ChartLabel
+
+Dados-
+Até ao momento estão a ser usados dados de teste, declarados dentro de cada gráfico
